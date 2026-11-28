@@ -1,0 +1,25 @@
+<script>
+const operator = "*";
+const a = 12;
+const b = 5;
+let result;
+
+switch (operator) {
+  case "+":
+    result = a + b;
+    break;
+  case "-":
+    result = a - b;
+    break;
+  case "*":
+    result = a * b;
+    break;
+  case "/":
+    result = b !== 0 ? a / b : "Cannot divide by zero";
+    break;
+  default:
+    result = "Unsupported operator";
+}
+
+console.log(result); // Output: 60
+</script>

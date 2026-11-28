@@ -1,0 +1,16 @@
+<script>
+    const orderTotal =parseInt(prompt("Enter the value is::"))
+let shippingFee;
+
+if (orderTotal >= 1000) {
+  shippingFee = 0;
+} else if (orderTotal >= 500) {
+  shippingFee = 40;
+} else if (orderTotal > 0) {
+  shippingFee = 80;
+} else {
+  shippingFee = 0;
+}
+
+console.log(`Shipping Fee: ₹${shippingFee}`); // Output: Shipping Fee: ₹40
+</script>

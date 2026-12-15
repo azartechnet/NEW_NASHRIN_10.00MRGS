@@ -1,0 +1,16 @@
+<script>
+    function checkNumber(input) {
+  // Check if the input is empty or not a valid number
+  if (input === "" || input === null || isNaN(input)) {
+    console.log(`"${input}" is NOT a valid number.`);
+  } else {
+    console.log(`"${input}" IS a valid number.`);
+  }
+}
+
+// Testing with different values
+checkNumber(25);        // "25" IS a valid number.
+checkNumber("100");     // "100" IS a valid number.
+checkNumber("Hello");   // "Hello" is NOT a valid number.
+checkNumber("");        // "" is NOT a valid number.
+</script>

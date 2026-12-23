@@ -1,0 +1,9 @@
+<body>
+  <p id="demo"></p>
+
+  <script>
+    const makePair = (a, b) => ({ product: a * b, sum: a + b });
+    const result = makePair(5, 5);
+    document.getElementById("demo").textContent = `${result.product} (sum: ${result.sum})`;
+  </script>
+</body>
